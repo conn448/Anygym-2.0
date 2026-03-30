@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnyGym Assistant</title>
+  <meta http-equiv="refresh" content="0;url=https://claude.ai/public/artifacts/c1972a4b-f79a-4eb3-861f-bb061e97b260" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px 20px;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    h1 {
+      font-size: 36px;
+      color: #e64a19;
+    }
+    p {
+      font-size: 18px;
+      opacity: 0.8;
+    }
+    .fallback-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      background: #e64a19;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .fallback-link:hover {
+      background: #d84315;
+    }
+  </style>
+</head>
+<body>
+  <h1>AnyGym Assistant 🤖</h1>
+  <p>Redirecting you to your AI-powered assistant…</p>
+  <p>If nothing happens, click below:</p>
+  <a class="fallback-link" href="https://claude.ai/public/artifacts/c1972a4b-f79a-4eb3-861f-bb061e97b260" target="_blank">
+    Open Assistant
+  </a>
+  <p style="margin-top:50px; font-size:14px; opacity:0.5;">Powered by AnyGym</p>
+</body>
+</html>
